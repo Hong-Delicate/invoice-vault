@@ -1,0 +1,25 @@
+{
+  "name": "invoice-vault",
+  "version": "1.6.5",
+  "private": true,
+  "description": "票据库 · 本地发票管理：文件夹即数据库，PDF 拖进来自动识别、按项目归集、生成统计",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "node server.js",
+    "app": "electron .",
+    "samples": "python tools/gen_samples.py",
+    "pack": "node tools/package.js",
+    "installer": "node tools/make-installer.js",
+    "icon": "node tools/make-icon.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "imapflow": "^2.12.2",
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^33.4.11",
+    "playwright-core": "^1.65.1"
+  }
+}

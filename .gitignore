@@ -1,0 +1,20 @@
+# 依赖与构建产物
+node_modules/
+out/
+build/
+dist/
+release/
+.runtime/
+
+# 运行期数据（索引、配置、邮箱去重记录、界面缓存、个人发票）
+data/
+.userdata/
+发票库/
+
+# 临时文件
+*.log
+*.tmp
+*.bak
+.installer-build.nsi
+.DS_Store
+Thumbs.db
